@@ -1,16 +1,17 @@
 ## Dans ce document…
 
-- [Voix passive](voix-passive)
-- [Ton](ton)
-- [Intention](intention)
-- [Adverbes, locutions adverbiales et compléments circonstanciels](adverbes-locutions-adverbiales-et-compléments-circonstanciels)
-- [Mots français à n’importe quel coût](mots-français-à-nimporte-quel-coût)
-- [Erreurs classiques de conjugaison](erreurs-classiques-de-conjugaison)
-- [Gérondif](gérondif)
-- [Participes passés](participes-passés)
-- [Faux amis](faux-amis)
-- [Au sujet de l’écriture inclusive](au-sujet-de-lécriture-inclusive)
-- [Typographie](typographie)
+- [Voix passive](#voix-passive)
+- [Ton](#ton)
+- [Intention](#intention)
+- [Adverbes, locutions adverbiales et compléments circonstanciels](#adverbes-locutions-adverbiales-et-compléments-circonstanciels)
+- [Mots français à n’importe quel coût](#mots-français-à-nimporte-quel-coût)
+- [Erreurs classiques de conjugaison](#erreurs-classiques-de-conjugaison)
+- [Gérondif](#gérondif)
+- [Participes passés](#participes-passés)
+- [Faux amis](#faux-amis)
+- [Au sujet de l’écriture inclusive](#au-sujet-de-lécriture-inclusive)
+- [Typographie](#typographie)
+
 
 Ce document tente de centraliser l’ensemble des éléments importants du savoir-faire de traduction technique des membres de l’équipe, notamment les traducteurs chevronnés, afin d’aider les plus novices à monter en gamme rapidement, et de réduire la charge lors des revues de code internes sur les PR de traduction.
 
