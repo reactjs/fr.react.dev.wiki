@@ -1,4 +1,16 @@
-*(Work in progress)*
+## Dans ce document…
+
+- [Voix passive](voix-passive)
+- [Ton](ton)
+- [Intention](intention)
+- [Adverbes, locutions adverbiales et compléments circonstanciels](adverbes-locutions-adverbiales-et-compléments-circonstanciels)
+- [Mots français à n’importe quel coût](mots-français-à-nimporte-quel-coût)
+- [Erreurs classiques de conjugaison](erreurs-classiques-de-conjugaison)
+- [Gérondif](gérondif)
+- [Participes passés](participes-passés)
+- [Faux amis](faux-amis)
+- [Au sujet de l’écriture inclusive](au-sujet-de-lécriture-inclusive)
+- [Typographie](typographie)
 
 Ce document tente de centraliser l’ensemble des éléments importants du savoir-faire de traduction technique des membres de l’équipe, notamment les traducteurs chevronnés, afin d’aider les plus novices à monter en gamme rapidement, et de réduire la charge lors des revues de code internes sur les PR de traduction.
 
@@ -271,20 +283,105 @@ En revanche, si ça concerne genre 2–3 occurrences dans toute la page, n’hé
 
 ## Typographie
 
+Bon, @tdd (Christophe) est un *typonazi*, alors méfiez-vous 😅  Et lui aussi d’ailleurs, parce que @JeremiePat a une formation d’imprimeur et ne le laissera pas dire des conneries ! 😂
+
+La typographie anglaise est très distincte de la française, et tout aussi [compliquée](https://www.amazon.fr/Merriam-Websters-Guide-Punctuation-Style-Merriam-Webster/dp/0877799210).
+
 ### Signes diacritiques et majuscules
+
+En français, nous avons quelques diacritiques, mais pas trop : les accents aigü, grave, circonflexe, le tréma et la cédille.  **Les majuscules les portent aussi**, ce qui est une tanné pour les utilisateurs de Windows, dont la saisie clavier ne le gère pas nativement (si vous passez en majuscules verrouillées, saisir un é affichera 2, un è donnera 7, un ç donnera 9, un à donnera 0, un ù donnera par exemple %, et ainsi de suite).
+
+Pour celles et ceux sous Windows, le circonflexe et le tréma, étant tapés par succession, marchent quand même.  Pour le reste, une astuce consiste à taper la lettre en minuscule puis à demander à votre éditeur de la convertir en majuscule (par exemple dans VS Code, la commande *Transformer en majuscule*).  On peut aussi aller piocher le caractère dans la palette des caractères.
+
+Vous pouvez aussi les récupérer dans [la liste un peu plus bas](#copiez-collez)
+
+Sur OSX et Linux, les majuscules verrouillées marchent bien ; la majuscule temporaire (*Shift*), elle, change le glyphe de la touche, attention !
 
 ### Espaces insécables
 
+En français, les signes de ponctuation doubles (le deux-points, le point-virgule, le point d’exclamation et le point d’interrogation) sont précédées d’une espace demi-fine insécable.  C’est cool et joli, mais en pratique chiant à taper, même sur un joli clavier Mac français…
+
+*(Les traitements de texte le font normalement tous seuls, s’il savent que la langue active est le français.)*
+
+Un des intérêts est d’éviter que le signe double soit tout seul en début de ligne en raison du retour automatique de formatage. L’anglais, qui n’insère aucune forme d’espace avant ces ponctuations, n’a pas le souci.
+
+On se contente donc généralement d’une espace insécable de largeur classique, plus facile à chercher ou taper.  Sur Mac français notamment, <kbd>Alt+Espace</kbd> insère une espace insécable littérale (le `&nbsp;` de HTML/XML). Sur Windows, on a le bon vieux <kbd>Alt+160</kbd> (160 est le code décimal du caractère en question) Essayez d’utiliser un littéral plutôt que l’entité HTML, mais si vous galérez, l’entité marche aussi (et au moins, on sera sûrs de votre gestion d’espace en regardant le code source !)
+
 ### Guillemets français
+
+Les guillemets anglais sont `“` (ouvrant) et `”` (fermants). Si on cite de l’anglais, on les utilise (et on met en italiques pour renforcer visuellement le changement de langue). Ils sont collés au texte qu’ils encadrent. Exemple : *“awesome”*
+
+Les guillemets français sont les « chevrons » (`«` et `»`) et sont séparés du texte encadré par des demi-fines insécables (donc des insécables pour nous, la demi-fine étant une tannée à taper). Exemple : « topissime ».
+
+### Apostrophe
+
+L’apostrophe n’est pas juste le `'` du clavier, mais bien le `’`.  Christophe a tendance à le taper directement propre dans le source, mais pour la partie prose en tout cas, le traitement Markdown appliqué par le système du site transformera automatiquement `'` et apostrophe propre, donc ne soyez pas trop à fond là-dessus.
+
+Pour les littéraux chaîne de caractère dans le code en revanche, s’il doit y en avoir, essayez de mettre le bon glyphe, ne serait-ce que pour ne pas avoir à jouer sur les délimiteurs ou l’échappement du littéral.
 
 ### Points de suspension
 
-### Formes interrogatives avec tirets ou apostrophes
+En anglais, il n’y a pas toujours de points de suspension.  Le code d’imprimerie américain précise qu’on emploie normalement trois points séparés par des demi-fines, avec un point final derrière en cas de fin de phrase (cas majoritaire).  Berk.
 
-### C’est à dire et Tout à fait
+En français on a le glyphe : `…` (entité HTML : `&hellip;`, pour *horizontal ellipsis*).  Attention toutefois, dans du code, on ne l’utilisera pas car en lecture diagonale on dirait trop un *underscore* (trait de soulignement) ; on le réservera au corps de texte, à la prose.  Il suffit à terminer la phrase et n’est jamais suivi d’un point final.
+
+### Formes interrogatives avec traits d’union ou apostrophes
+
+C'est un des plus jolis pièges de la langue française : mange-t-il ou mange-t’il ? Va-t’en ou va-t-en ?
+
+Il y a un certain nombre de règles, la confusion pouvant surgir entre l’euphonie et l’élision.  [Cette petite page est mochissime mais bien fichue](https://www.francaisfacile.com/exercices/exercice-francais-2/exercice-francais-64614.php) pour vous expliquer tout ça 😉
+
+### « C’est-à-dire » et « Tout à fait »
+
+La première prend toujours des traits d’union, la seconde jamais, déjà (la version avec traits d’union est totalement vieillie).
+
+Par ailleurs, « tout à fait » ne veut pas dire « d’accord », mais « entièrement », « complètement », à la rigueur « absolument ».
 
 ### Ponctuations et parenthèses
 
-### Tirets cadratins
+Si le début d’une phrase est *dans* les parenthèses, sont point final aussi.  Dans le cas contraire, le point final est après.  Auquel cas on évite de terminer la parenthèse par « etc. » car `.).` est moche comme tout (on préfèrera tricher avec « et ainsi de suite » à la place, même si ça n’a pas toujours le même sens que « etc. »).
 
-### Tirets semi-cadratins
+Exemples :
+
+> React retrouvera ses petits (où qu’ils soient).
+
+> React retrouvera ses petits. (Et si ce n’est pas le cas, signalez-le sur GitHub.)
+
+### Tirets cadratins et semi-cadratins
+
+On a tendance à utiliser le « tiret du 6 » (notion 100% clavier FR PC, car sur Mac ce n’est pas du tout sur le 6) pour tout et n’importe quoi.  En pratique, il est acceptable comme trait d’union, à la rigueur, mais c’est tout.
+
+Le **tiret cadratin** (entité HTML : `&mdash;`) est utilisé pour les apartés, un peu comme les parenthèses.  Les textes anglais peuvent y recourir, mais ils ont plutôt tendance à choisir la facilité en utilisant un tiret, et en tous les cas l’entourent d’espaces.  On remplacera par un cadratin sans entourage :
+
+> [A]djusting it dynamically can be useful — for example, to poll for […]
+
+⬇️
+
+> […] l’ajuster dynamiquement peut être utile—par exemple, pour […]
+
+Le **tiret semi-cadratin** (entité HTML : `&ndash;`) est spécifiquement utilisé en français pour les intervalles. Par exemple, on n’écrira pas « 3-5 jours » (tirets) ni « 3—5 jours » (cadratin), mais « 3–5 jours » (semi-cadratin).
+
+**Attention : dans une police à chasse fixe** (*monospace*), ces trois tirets sont souvent très similaires visuellement. Contrôlez bien le rendu final de votre Markdown.
+
+Notez par ailleurs que le **signe moins** mathématique (entité HTML `&minus;`) n’est ni la même hauteur, ni la même largeur, ni la même épaisseur.  Il est conçu pour être aligné sur le signe plus.
+
+### Copiez-collez !
+
+Besoin d’un caractère vite fait ?  Gardez-moi cette section au chaud !
+
+|Nom|Caractère|Entité HTML|Clavier Mac FR|
+|-|-|-|-|
+|É majuscule|É|`&Eacute;`|<kbd>⇪</kbd> puis <kbd>é</kbd>|
+|È majuscule|È|`&Egrave;`|<kbd>⇪</kbd> puis <kbd>è</kbd>|
+|À majuscule|À|`&Agrave;`|<kbd>⇪</kbd> puis <kbd>à</kbd>|
+|Ù majuscule|Ù|`&Ugrave;`|<kbd>⇪</kbd> puis <kbd>ù</kbd>|
+|Ç majuscule|Ç|`&Ccedil;`|<kbd>⇪</kbd> puis <kbd>ç</kbd>|
+|Guillemet ouvrant anglais|“|`&ldquo;`|<kbd>Alt+3</kbd>|
+|Guillemet fermant anglais|”|`&rdquo;`|<kbd>Alt+Maj+3</kbd>|
+|Guillemet ouvrant français|«|`&laquo;`|<kbd>Alt+7</kbd>|
+|Guillemet fermant français|»|`&raquo;`|<kbd>Alt+Maj+7</kbd>|
+|Espace insécable| |`&nbsp;`|<kbd>Alt+Espace</kbd>|
+|Point de suspension|…|`&hellip;`|<kbd>Alt+;</kbd>|
+|Point milieu|·|`&middot;`|N/D|
+|Tiret cadratin|—|`&mdash;`|<kbd>Alt+-</kbd>|
+|Tiret semi-cadratin|–|`&ndash;`|<kbd>Alt+Maj+-</kbd>|
