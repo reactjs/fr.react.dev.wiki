@@ -2,6 +2,8 @@
 
 *(Work in progress)*
 
+Ce document tente de centraliser l’ensemble des éléments importants du savoir-faire de traduction technique des membres de l’équipe, notamment les traducteurs chevronnés, afin d’aider les plus novices à monter en gamme rapidement, et de réduire la charge lors des revues de code internes sur les PR de traduction.
+
 ## Voix passive
 
 L’anglais recourt énormément à la voix passive.  Parfois, le français fera la même chose :
@@ -26,19 +28,24 @@ Notez que la documentation de React essaie très fort de favoriser la voix activ
 
 ## Ton
 
-Cela -> ça
+La doc contient des pages [plus ou moins formelles](https://github.com/reactjs/reactjs.org/blob/master/CONTRIBUTING.md#guidelines-for-text), et il faut respecter ce ton.  Selon l’objectif de la page (ex. accompagnement de tuto vs. référence API intégrale), le ton ne sera pas le même.  Une page, ou même une section de doc, dont le ton varie trop est vite source de gêne.
 
-Pas d’effets de style
+Par exemple, « cela » est assez ampoulé et formel, on préfèrera généralement le plus fluide « Ça ».
 
-Pas de formalisme
+Essayez de résister à la tentation des figures de style.  On n’est pas dans une copie de philo ou un article de journal d’Afrique équatoriale, qui font un concours permanent de métaphores, allitérations, zeugmes et autres ressorts visant surtout à établir leur culture littéraire mais oublient de faire passer un message clair.
 
-Idiômes
+Une doc technique sert à transmettre une info de façon claire et concise. On suit la règle d’Hemingway, autant que possible : sujet, verbe, complément.  Au présent de l’indicatif et en voix active, autant que possible.
 
-Pages formelles et informelles
+### Idiômes
+
+Si vous tombez sur du contenu utilisant des expressions idiomatiques, peut-être spécifiques aux US, et que vous n’êtes pas sûr-e de comment procéder, jetez d’abord un œil au [glossaire](https://github.com/reactjs/fr.reactjs.org/wiki/Glossaire) pour voir si on n’a pas déjà référencé une traduction de référence, et sinon renseignez-vous : cet idiome porte avec lui un ton, une intention, qu’il faut essayer de retranscrire au plus près dans notre choix d’expressions équivalentes.
 
 ## Intention
 
+<!-- RESUME -->
+
 Sens et objectif de la phrase dans son ensemble
+
 Faire aboutir une manip’ vs. exactitude dans le détail
 
 ## Adverbes et locutions adverbiales
@@ -57,7 +64,7 @@ S’ils apparaissent de nombreuses fois dans un texte, on se contentera d’une 
 
 VF acceptables même à répétition : « fermeture lexicale » (*closure*), « fonction de rappel » (*callback*), « abonnement » (*subscription*).
 
-**Pour en savoir plus, consultez notre [glossaire](#FIXME)**
+**Pour en savoir plus, consultez notre [glossaire](https://github.com/reactjs/fr.reactjs.org/wiki/Glossaire)**
 
 ## Erreurs classiques de conjugaison
 
@@ -129,6 +136,8 @@ On recommande donc plutôt le recours à un masculin pluriel, moins genré (mêm
 
 ## Typographie
 
+Signes diacritiques et majuscules
+
 Espaces insécables
 
 Guillemets français
@@ -140,3 +149,7 @@ Ponctuations et parenthèses
 Tirets cadratins
 
 Tirets semi-cadratins
+
+----
+
+# Glossaire
