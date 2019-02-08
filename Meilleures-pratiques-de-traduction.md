@@ -149,7 +149,3 @@ Ponctuations et parenthèses
 Tirets cadratins
 
 Tirets semi-cadratins
-
-----
-
-# Glossaire
