@@ -3,6 +3,7 @@
 - [Voix passive](#voix-passive)
 - [Ton](#ton)
 - [Intention](#intention)
+- [Exemples et codes sources](#exemples-et-codes-sources)
 - [Adverbes, locutions adverbiales et compléments circonstanciels](#adverbes-locutions-adverbiales-et-compléments-circonstanciels)
 - [Mots français à n’importe quel coût](#mots-français-à-nimporte-quel-coût)
 - [Erreurs classiques de conjugaison](#erreurs-classiques-de-conjugaison)
@@ -60,6 +61,55 @@ En termes d’intention, il faut garder à l’esprit le contexte général du t
 Si on est sur une page de type **tuto, Bien démarrer**, etc. on est sur un contenu **d’accompagnement, pas-à-pas**.  Nos priorités sont la *simplicité*, la *clarté*, l’absence de toute zone d’ombre et ambiguïté, et de nous assurer qu’à tout moment, nos lecteurs ont déjà toutes les infos dont ils ont besoin pour accomplir leur manip’, **mais rien de plus, pas de superflu**.  Parfois, une petite approximation (que ce soit dans l’absolu ou vis-à-vis du texte original) sera plus utile qu’une exactitude rigoureuse.
 
 À l’inverse, une **page de référence** de l’API est là pour une consultation plus experte, plus détaillée : elle doit contenir 100% de l’info associée, ne rien laisser de côté, et être absolument exacte.
+
+## Exemples et codes sources
+
+Règles d’or :
+
+- On **ne traduit pas** les identifiants (variables, fonctions, etc.)
+- On **traduit** les littéraux chaînes de caractère et les textes littéraux dans JSX
+- On **traduit** les commentaires
+- Dans les traductions, on n’utilise pas le point de suspension (`…`), qui ressemble trop, en lecture rapide et en police à chasse fixe, au soulignement (*underscore*), mais trois points distinct (`...`).
+
+Exemples :
+
+```js
+function ExpenseForm() {
+  // Acceptable si ça n’affecte pas d’autres composants :
+  SuperCalculator.initializeIfNotReady();
+
+  // Suite du rendu...
+}
+```
+
+- Traduction des commentaires
+- Trois points au lieu des points de suspension
+
+```js
+function Form({ showMessage }) {
+  let message = null;
+  if (showMessage) {
+    message = <p>Je viens d’être ajouté ici !</p>;
+  }
+  return (
+    <dialog>
+      {message}
+      <input />
+    </dialog>
+  );
+}
+```
+
+- Traduction des textes littéraux au sein de JSX
+
+```js
+let inputNode = dialogNode.firstChild;
+let pNode = document.createElement('p');
+pNode.textContent = 'Je viens d’être ajouté ici !';
+dialogNode.insertBefore(pNode, inputNode);
+```
+
+- Traduction des littéraux chaîne de caractère
 
 ## Adverbes, locutions adverbiales et compléments circonstanciels
 
