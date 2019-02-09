@@ -62,6 +62,8 @@ Si on est sur une page de type **tuto, Bien démarrer**, etc. on est sur un cont
 
 À l’inverse, une **page de référence** de l’API est là pour une consultation plus experte, plus détaillée : elle doit contenir 100% de l’info associée, ne rien laisser de côté, et être absolument exacte.
 
+Un cas particulier de cette notion d'intention, ce sont les titres et sous-titres. Dans la mesure ou ils sont très court et parfois très idiomatiques, ne vous forcez pas à les traduire au plus proche. Il est plus efficace de comprendre l'intention des titres et de proposer des titres radicalement différents dans leur forme mais qui vont porter l'intention original.
+
 ## Exemples et codes sources
 
 Règles d’or :
