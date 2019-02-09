@@ -144,7 +144,7 @@ Les articles et docs techniques respectueux de leur lectorat emploient volontier
 
 Ou encore :
 
-> On you’re done, You might want to clean the cache.
+> Once you’re done, You might want to clean the cache.
 
 ️️⬇️
 
@@ -184,7 +184,7 @@ L’anglais a une forme particulière : un article possessif suivi d’un verbe
 
 > They think that *React’s being faster* is why people use it
 
-> All you cared about is my wiring the money to your account every week!
+> All you cared about was my wiring the money to your account every week!
 
 En français, ça devient des subordonnées, souvent à la voix active, et souvent en plaçant la subordonnée sur la fin pour plus de clarté :
 
@@ -216,15 +216,15 @@ Ce ne sont pas « actuel(lement) » et « courant / couramment », mais resp
 
 ### *To comprise*
 
-Ce n’est pas « comprendre », ni au sens intellectuel (« j’ai compris ») ni au sens compositif (« ce kit de démarrage comprend X objets »), mais ça à trait au second.
+Ce n’est pas « comprendre », ni au sens intellectuel (« j’ai compris ») ni au sens compositif (« ce kit de démarrage comprend X objets »), mais ça a trait au second.
 
 L’anglais inverse le sujet par rapport au français : *Three elements comprise the native platform”* est donc traduit par, au choix :
 
-> La plate-forme native est consistuée de trois éléments (**forme à favoriser**)
+> La plateforme native est constituée de trois éléments (**forme à favoriser**)
 
-> La plate-forme native comprend trois éléments
+> La plateforme native comprend trois éléments
 
-> La plate-forme native consiste en trois éléments
+> La plateforme native consiste en trois éléments
 
 ### *Consistent(-cy)*
 
@@ -264,7 +264,7 @@ Ici, on l’emploie en opposition, là où on pourrait dire *although*.  Il exis
 
 |anglais|français|
 |-|-|
-|*Loose* vs. *Lose*|Un seul O = laxiste, relâché, décontracté, approximatif.  Deux O = perdre.|
+|*Loose* vs. *Lose*|Deux O = laxiste, relâché, décontracté, approximatif.  Un seul O = perdre.|
 |*Address*|Un seul D !|
 |*Authenticate*|On ajoute un « fi » : authenti**fi**er.|
 |*Develop(er)*|Deux P (moyen mnémotechnique : le nombre de consonnes se… développe. Mouais).|
