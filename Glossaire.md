@@ -3,11 +3,13 @@
 |anglais|français|
 |-|-|
 |Arrow function|Fonction fléchée|
+|Bug|Bug (en aucun cas le moche et inutilisé *bogue*, **mais** on dira *déboguer*)
 |Callback|Fonction de rappel|
 |Class component(s)|Composant(s) à base de classe|
 |Closure|Fermeture lexicale (NdT initiale, VF à favoriser)|
 |Confusing|Déroutant, déconcertant. Voir aussi *Confusion* dans la liste qui suit.|
 |Context|Contexte (au sens React : avec une majuscule)|
+|Debug|Déboguer|
 |Error Boundaries|Périmètre d’erreur (NdT initiale, VO à favoriser)|
 |Feature|Fonctionnalité / Aspect (suivant le contexte)|
 |Function component(s)|Fonction(s) composant(s)|
@@ -19,6 +21,7 @@
 |Listener, Event Listener, Event Handler|Écouteur, Écouteur d’événement, Gestionnaire d’événement|
 |Markup|Balisage|
 |Placeholder|Valeur suggérée|
+|Predictible|Prévisible|
 |Portals|Portals (pas de VF)|
 |Prop(s)|Prop(s)|
 |Reconcilation / Reconciler|Réconciliation / Réconcilieur|
@@ -29,6 +32,7 @@
 |Tag|Balise|
 |Tutorial|Tutoriel (éviter Didacticiel)|
 |Typechecking|Validation de types|
+|UI|Interface utilisateur|
 |Web Components|Web Components (VF inutilisée, favoriser la VO)|
 
 ## Ce qui a besoin d’explications
