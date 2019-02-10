@@ -5,6 +5,7 @@
 |anglais|français|
 |-|-|
 |Arrow function|Fonction fléchée|
+|Callback|Fonction de rappel|
 |Class component(s)|Composant(s) à base de classe|
 |Closure|Fermeture lexicale (NdT initiale, VF à favoriser)|
 |Confusing|Déroutant, déconcertant. Voir aussi *Confusion* dans la liste qui suit.|
