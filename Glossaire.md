@@ -1,5 +1,3 @@
-*(Work in Progress)*
-
 ## Ce qui se passe d’explications
 
 |anglais|français|
