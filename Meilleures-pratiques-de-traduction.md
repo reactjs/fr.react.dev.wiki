@@ -3,6 +3,7 @@
 - [Voix passive](#voix-passive)
 - [Ton](#ton)
 - [Intention](#intention)
+- [IDs de titres et ancres des liens](ids-de-titres-et-ancres-des-liens)
 - [Exemples et codes sources](#exemples-et-codes-sources)
 - [Adverbes, locutions adverbiales et compléments circonstanciels](#adverbes-locutions-adverbiales-et-compléments-circonstanciels)
 - [Mots français à n’importe quel coût](#mots-français-à-nimporte-quel-coût)
@@ -64,12 +65,22 @@ Si on est sur une page de type **tuto, Bien démarrer**, etc. on est sur un cont
 
 Un cas particulier de cette notion d'intention, ce sont les titres et sous-titres. Dans la mesure ou ils sont très court et parfois très idiomatiques, ne vous forcez pas à les traduire au plus proche. Il est plus efficace de comprendre l'intention des titres et de proposer des titres radicalement différents dans leur forme mais qui vont porter l'intention original.
 
+## IDs de titres et ancres des liens
+
+Chaque titre des pages utilise un ID explicite, par exemple :
+
+```md
+## Using State Correctly {#using-state-correctly}
+```
+**Ne traduisez jamais l'ID**. Il est utilisé par des liens entrants partout dans le reste du site, et doit être préservé. Par ailleurs, un avantage de cette approche est qu'elle permet de conserver la même URL ciblée (avec une ancre) d'une langue à l'autre : il suffit de changer le sous-domaine de langue.
+
 ## Exemples et codes sources
 
 Règles d’or :
 
 - On **ne traduit pas** les identifiants (variables, fonctions, etc.)
 - On **traduit** les littéraux chaînes de caractère et les textes littéraux dans JSX
+  - On peut notamment traduire les **prénoms**, s'ils sont clairement de culture anglaise, vers un prénom d’initiale équivalente mais plus répandu en français (ex. “Taylor” qui devient « Thierry »)
 - On **traduit** les commentaires
 - Dans les traductions, on n’utilise pas le point de suspension (`…`), qui ressemble trop, en lecture rapide et en police à chasse fixe, au soulignement (*underscore*), mais trois points distinct (`...`).
 
