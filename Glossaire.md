@@ -20,6 +20,7 @@
 |Lifecycle|Cycle de vie|
 |Linter|Linter (pas de VF)|
 |Listener, Event Listener, Event Handler|Écouteur, Écouteur d’événement, Gestionnaire d’événement|
+|“looks like this”|« ressemble à ceci »|
 |Markup|Balisage|
 |Placeholder|Valeur suggérée|
 |Predictible|Prévisible|
