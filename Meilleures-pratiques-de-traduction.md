@@ -3,7 +3,7 @@
 - [Voix passive](#voix-passive)
 - [Ton](#ton)
 - [Intention](#intention)
-- [IDs de titres et ancres des liens](ids-de-titres-et-ancres-des-liens)
+- [Titres, IDs de titres et ancres des liens](titres-ids-de-titres-et-ancres-des-liens)
 - [Exemples et codes sources](#exemples-et-codes-sources)
 - [Adverbes, locutions adverbiales et compléments circonstanciels](#adverbes-locutions-adverbiales-et-compléments-circonstanciels)
 - [Mots français à n’importe quel coût](#mots-français-à-nimporte-quel-coût)
@@ -65,7 +65,13 @@ Si on est sur une page de type **tuto, Bien démarrer**, etc. on est sur un cont
 
 Un cas particulier de cette notion d'intention, ce sont les titres et sous-titres. Dans la mesure ou ils sont très court et parfois très idiomatiques, ne vous forcez pas à les traduire au plus proche. Il est plus efficace de comprendre l'intention des titres et de proposer des titres radicalement différents dans leur forme mais qui vont porter l'intention original.
 
-## IDs de titres et ancres des liens
+## Titres, IDs de titres et ancres des liens
+
+Nombre de titres sont en “Title Case”, avec la plupart des initiales en majuscules.  Pour des raisons d'élégance, on laisse généralement en minuscules les articles et prépositions (déjà le cas dans la VO) :
+
+```md
+## Convertir une Fonction en Classe {#converting-a-function-to-a-class}
+```
 
 Chaque titre des pages utilise un ID explicite, par exemple :
 
