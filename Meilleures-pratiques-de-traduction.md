@@ -128,6 +128,22 @@ dialogNode.insertBefore(pNode, inputNode);
 
 - Traduction des littéraux chaîne de caractère
 
+### ⚠️ Attention à vos réglages d’éditeur ! ⚠️ 
+
+Si vous avez un un formatage actif, typiquement [Prettier](https://prettier.io), prenez bien garde de ne pas le laisser reformater aveuglément le Markdown, et surtout le code source des blocs d'exemple.
+
+La doc React emploie le *style par défaut* de Prettier ; si vous avez des réglages distincts par ailleurs, assurez-vous pour votre dossier de travail sur cette traduction d'utiliser les défauts pour JavaScript, à savoir :
+
+- Points-virgules
+- Indentation constituée de 2 espaces
+- Pas de parenthèses autour de l’argument unique d'une fonction fléchée
+- Guillemets simples pour les chaînes, sauf en JSX (doubles)
+- Pas de virgules terminales (*trailing commas*)
+- Chevrons fermants JSX sur leur ligne propre
+- [etc.](https://prettier.io/docs/en/options.html)
+
+Faites aussi attention au retour forcé à la ligne automatique (possible avec des extensions type Rewrap), qui pourrit bien les diffs ensuite…
+
 ## Liens vers des docs externes
 
 Les docs font souvent des liens vers des docs de référence au sujet du langage JavaScript, du DOM, etc.  Vérifiez à chaque fois si le source propose une VF quali, et si c'est le cas, adaptez le lien.  En revanche, ne changez jamais de source, quitte à laisser une cible anglophone.
