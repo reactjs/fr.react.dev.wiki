@@ -3,7 +3,7 @@
 - [Voix passive](#voix-passive)
 - [Ton](#ton)
 - [Intention](#intention)
-- [Titres, IDs de titres et ancres des liens](titres-ids-de-titres-et-ancres-des-liens)
+- [Titres, IDs de titres et ancres des liens](#titres-ids-de-titres-et-ancres-des-liens)
 - [Exemples et codes sources](#exemples-et-codes-sources)
 - [Adverbes, locutions adverbiales et compléments circonstanciels](#adverbes-locutions-adverbiales-et-compléments-circonstanciels)
 - [Mots français à n’importe quel coût](#mots-français-à-nimporte-quel-coût)
@@ -73,11 +73,8 @@ Nombre de titres sont en “Title Case”, avec la plupart des initiales en maju
 ## Convertir une Fonction en Classe {#converting-a-function-to-a-class}
 ```
 
-Chaque titre des pages utilise un ID explicite, par exemple :
+Vous remarquerez par ailleurs, comme ci-dessus, que chaque titre de pages utilise un ID explicite.
 
-```md
-## Using State Correctly {#using-state-correctly}
-```
 **Ne traduisez jamais l'ID**. Il est utilisé par des liens entrants partout dans le reste du site, et doit être préservé. Par ailleurs, un avantage de cette approche est qu'elle permet de conserver la même URL ciblée (avec une ancre) d'une langue à l'autre : il suffit de changer le sous-domaine de langue.
 
 ## Exemples et codes sources
