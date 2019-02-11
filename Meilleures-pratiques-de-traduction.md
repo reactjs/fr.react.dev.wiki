@@ -5,6 +5,7 @@
 - [Intention](#intention)
 - [Titres, IDs de titres et ancres des liens](#titres-ids-de-titres-et-ancres-des-liens)
 - [Exemples et codes sources](#exemples-et-codes-sources)
+- [Liens vers des docs externes](#liens-vers-des-docs-externes)
 - [Adverbes, locutions adverbiales et compléments circonstanciels](#adverbes-locutions-adverbiales-et-compléments-circonstanciels)
 - [Mots français à n’importe quel coût](#mots-français-à-nimporte-quel-coût)
 - [Erreurs classiques de conjugaison](#erreurs-classiques-de-conjugaison)
@@ -126,6 +127,12 @@ dialogNode.insertBefore(pNode, inputNode);
 ```
 
 - Traduction des littéraux chaîne de caractère
+
+## Liens vers des docs externes
+
+Les docs font souvent des liens vers des docs de référence au sujet du langage JavaScript, du DOM, etc.  Vérifiez à chaque fois si le source propose une VF quali, et si c'est le cas, adaptez le lien.  En revanche, ne changez jamais de source, quitte à laisser une cible anglophone.
+
+**Les VF du MDN sont toujours quali**, profitez-en.
 
 ## Adverbes, locutions adverbiales et compléments circonstanciels
 
