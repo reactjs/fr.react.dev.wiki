@@ -3,6 +3,7 @@
 |anglais|français|
 |-|-|
 |Arrow function|Fonction fléchée|
+|Assign|Affecter (mais pour “assign the initial value of X”, on dira plutôt « initialiser X »|
 |Bug|Bug (en aucun cas le moche et inutilisé *bogue*, **mais** on dira *déboguer*)
 |Callback|Fonction de rappel|
 |Class component(s)|Composant(s) à base de classe|
