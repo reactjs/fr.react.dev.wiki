@@ -23,9 +23,10 @@
 |Listener, Event Listener, Event Handler|Écouteur, Écouteur d’événement, Gestionnaire d’événement|
 |“looks like this”|« ressemble à ceci »|
 |Markup|Balisage|
+|Note|Remarque (blocs jaunes des docs)|
 |Placeholder|Valeur suggérée|
 |Predictible|Prévisible|
-|Portals|Portals (pas de VF)|
+|Portals|Portails|
 |Prop(s)|Prop(s)|
 |Reconcilation / Reconciler|Réconciliation / Réconcilieur|
 |Reducer|Réducteur|
