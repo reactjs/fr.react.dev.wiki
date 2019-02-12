@@ -123,6 +123,24 @@ Une expression comme *“it should give you some insights about state management
 
 *Ne pas confondre avec “hindsight” (ci-avant).*
 
+### Instead
+
+La doc abonde de phrases suggérant une approche alternative en disant “do \[this and that and this\] instead.”  Il ne faut pas laisser ça en fin de phrase, et éviter la traduction « à la place », aussi.  On préfèrera de loin utiliser « plutôt » et le repositionner comme l’adverbe qu’il est.
+
+> perform your work in componentDidMount() or the other lifecycle methods instead
+
+⬇️
+
+> faites-le **plutôt** dans `componentDidMount()` ou d’autres méthodes de cycle de vie
+
+Ou encore :
+
+> consider using the prop directly instead
+
+⬇️
+
+> voyez si vous ne pouvez pas **plutôt** utiliser la prop directement
+
 ### Library
 
 Le terme VF « Bibliothèque » est très établi, alors on s’en sert.  J’assassinerai personnellement quiconque utilise à tort « librairie », qui est un faux-ami 😉
