@@ -5,6 +5,7 @@
 - [Intention](#intention)
 - [Titres, IDs de titres et ancres des liens](#titres-ids-de-titres-et-ancres-des-liens)
 - [Exemples et codes sources](#exemples-et-codes-sources)
+- [Liens CodePen](#liens-codepen)
 - [Liens vers des docs externes](#liens-vers-des-docs-externes)
 - [Adverbes, locutions adverbiales et compléments circonstanciels](#adverbes-locutions-adverbiales-et-compléments-circonstanciels)
 - [Mots français à n’importe quel coût](#mots-français-à-nimporte-quel-coût)
@@ -143,6 +144,21 @@ La doc React emploie le *style par défaut* de Prettier ; si vous avez des régl
 - [etc.](https://prettier.io/docs/en/options.html)
 
 Faites aussi attention au retour forcé à la ligne automatique (possible avec des extensions type Rewrap), qui pourrit bien les diffs ensuite…
+
+## Liens CodePen
+
+Les docs contiennent deux types de liens vers CodePen :
+
+- Les liens classiques, utilisant une cible `https://codepen.io/…`.  Il n'y a alors rien de particulier à faire, à part traduire le cœur de libellé en « Essayer sur CodePen ».
+- Les liens « REPL » de protocole `codepen://`.  Ces liens ont généralement un bloc de label vide, le texte par défaut étant un “Try it on CodePen” en grasses.  Mais ce bloc de label n'accepte pas de mise en forme (en tout cas pas de grasses).  Il faudra donc fournir le texte (toujours « Essayer sur CodePen » *et enrober l'ensemble du lien par des grasses* :
+
+```md
+[](codepen://components-and-props/extracting-components-continued)
+```
+⬇️
+```md
+**[Essayer sur CodePen](codepen://components-and-props/extracting-components-continued)**
+```
 
 ## Liens vers des docs externes
 
