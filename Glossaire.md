@@ -24,6 +24,7 @@
 |“looks like this”|« ressemble à ceci »|
 |Markup|Balisage|
 |Note|Remarque (blocs jaunes des docs)|
+|Parameter|Le plus souvent employé pour désigner la valeur réellement passée, donc « argument ». Si on parle formellement du paramètre de la signature, dans l'abstrait, on gardera « paramètre »|
 |Placeholder|Valeur suggérée|
 |Predictible|Prévisible|
 |Portals|Portails|
@@ -32,6 +33,7 @@
 |Reducer|Réducteur|
 |Render Props|Props de rendu|
 |Ref|Ref (pas de VF)|
+|Side effect(s)|Effet(s) de bord (on n'accorde pas « bord »)|
 |Subscription, Subscribe, Unsubscribe|Abonnement, S’abonner, Se désabonner|
 |Tag|Balise|
 |Tutorial|Tutoriel (éviter Didacticiel)|
