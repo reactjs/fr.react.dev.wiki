@@ -459,19 +459,19 @@ Notez par ailleurs que le **signe moins** mathématique (entité HTML `&minus;`)
 
 Besoin d’un caractère vite fait ?  Gardez-moi cette section au chaud !
 
-|Nom|Caractère|Entité HTML|Clavier Mac FR|
-|-|-|-|-|
-|É majuscule|É|`&Eacute;`|<kbd>⇪</kbd> puis <kbd>é</kbd>|
-|È majuscule|È|`&Egrave;`|<kbd>⇪</kbd> puis <kbd>è</kbd>|
-|À majuscule|À|`&Agrave;`|<kbd>⇪</kbd> puis <kbd>à</kbd>|
-|Ù majuscule|Ù|`&Ugrave;`|<kbd>⇪</kbd> puis <kbd>ù</kbd>|
-|Ç majuscule|Ç|`&Ccedil;`|<kbd>⇪</kbd> puis <kbd>ç</kbd>|
-|Guillemet ouvrant anglais|“|`&ldquo;`|<kbd>Alt+3</kbd>|
-|Guillemet fermant anglais|”|`&rdquo;`|<kbd>Alt+Maj+3</kbd>|
-|Guillemet ouvrant français|«|`&laquo;`|<kbd>Alt+7</kbd>|
-|Guillemet fermant français|»|`&raquo;`|<kbd>Alt+Maj+7</kbd>|
-|Espace insécable| |`&nbsp;`|<kbd>Alt+Espace</kbd>|
-|Point de suspension|…|`&hellip;`|<kbd>Alt+;</kbd>|
-|Point milieu|·|`&middot;`|N/D|
-|Tiret cadratin|—|`&mdash;`|<kbd>Alt+-</kbd>|
-|Tiret semi-cadratin|–|`&ndash;`|<kbd>Alt+Maj+-</kbd>|
+|Nom|Caractère|Entité HTML|Clavier Mac FR|Clavier Win FR|
+|-|-|-|-|-|
+|É majuscule|É|`&Eacute;`|<kbd>⇪</kbd> puis <kbd>é</kbd>|<kbd>Alt+0201</kbd>|
+|È majuscule|È|`&Egrave;`|<kbd>⇪</kbd> puis <kbd>è</kbd>|<kbd>Alt+0200</kbd>|
+|À majuscule|À|`&Agrave;`|<kbd>⇪</kbd> puis <kbd>à</kbd>|<kbd>Alt+0192</kbd>|
+|Ù majuscule|Ù|`&Ugrave;`|<kbd>⇪</kbd> puis <kbd>ù</kbd>|<kbd>Alt+0217</kbd>|
+|Ç majuscule|Ç|`&Ccedil;`|<kbd>⇪</kbd> puis <kbd>ç</kbd>|<kbd>Alt+0199</kbd>|
+|Guillemet ouvrant anglais|“|`&ldquo;`|<kbd>Alt+3</kbd>|<kbd>Alt+0147</kbd>|
+|Guillemet fermant anglais|”|`&rdquo;`|<kbd>Alt+Maj+3</kbd>|<kbd>Alt+0148</kbd>|
+|Guillemet ouvrant français|«|`&laquo;`|<kbd>Alt+7</kbd>|<kbd>Alt+174</kbd>|
+|Guillemet fermant français|»|`&raquo;`|<kbd>Alt+Maj+7</kbd>|<kbd>Alt+175</kbd>|
+|Espace insécable| |`&nbsp;`|<kbd>Alt+Espace</kbd>|<kbd>Alt+255</kbd>|
+|Point de suspension|…|`&hellip;`|<kbd>Alt+;</kbd>|<kbd>Alt+0133</kbd>|
+|Point milieu|·|`&middot;`|N/D|<kbd>Alt+0183</kbd>|
+|Tiret cadratin|—|`&mdash;`|<kbd>Alt+-</kbd>|<kbd>Alt+0151</kbd>|
+|Tiret semi-cadratin|–|`&ndash;`|<kbd>Alt+Maj+-</kbd>|<kbd>Alt+0150</kbd>|
