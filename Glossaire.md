@@ -2,6 +2,7 @@
 
 |anglais|français|
 |-|-|
+|App|Appli (plus court et « réel » que « application »)|
 |Arbitrary|Quelconque (« arbitraire » sous-entend généralement une décision humaine)|
 |Arrow function|Fonction fléchée|
 |Assign|Affecter (mais pour “assign the initial value of X”, on dira plutôt « initialiser X »|
