@@ -6,6 +6,7 @@
 |Arbitrary|Quelconque (« arbitraire » sous-entend généralement une décision humaine)|
 |Arrow function|Fonction fléchée|
 |Assign|Affecter (mais pour “assign the initial value of X”, on dira plutôt « initialiser X »|
+|Assume, Assumption|Supposer, Supposition|
 |Bug|Bug (en aucun cas le moche et inutilisé *bogue*, **mais** on dira *déboguer*)
 |Callback|Fonction de rappel|
 |Class component(s)|Composant(s) à base de classe|
@@ -34,6 +35,7 @@
 |Reducer|Réducteur|
 |Render Props|Props de rendu|
 |Ref|Ref (pas de VF)|
+|Return|Renvoyer (« retourner » est une notion spatiale de rotation)|
 |Side effect(s)|Effet(s) de bord (on n'accorde pas « bord »)|
 |Subscription, Subscribe, Unsubscribe|Abonnement, S’abonner, Se désabonner|
 |Tag|Balise|
