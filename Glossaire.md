@@ -30,7 +30,7 @@
 |Placeholder|Valeur suggérée|
 |Predictible|Prévisible|
 |Portals|Portails|
-|Prop(s)|Prop(s)|
+|Prop(s)|Prop(s) (féminin)|
 |Reconcilation / Reconciler|Réconciliation / Réconcilieur|
 |Reducer|Réducteur|
 |Render Props|Props de rendu|
