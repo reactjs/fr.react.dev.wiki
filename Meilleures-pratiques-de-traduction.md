@@ -488,6 +488,17 @@ Besoin d’un caractère vite fait ?  Gardez-moi cette section au chaud !
 |Guillemet fermant français|»|`&raquo;`|<kbd>Alt+Maj+7</kbd>|<kbd>Alt+175</kbd>|
 |Espace insécable| |`&nbsp;`|<kbd>Alt+Espace</kbd>|<kbd>Alt+255</kbd>|
 |Point de suspension|…|`&hellip;`|<kbd>Alt+;</kbd>|<kbd>Alt+0133</kbd>|
-|Point milieu|·|`&middot;`|N/D|<kbd>Alt+0183</kbd>|
+|Point milieu|·|`&middot;`|<kbd>Alt+Maj+F</kbd>*|<kbd>Alt+0183</kbd>|
 |Tiret cadratin|—|`&mdash;`|<kbd>Alt+-</kbd>|<kbd>Alt+0151</kbd>|
 |Tiret semi-cadratin|–|`&ndash;`|<kbd>Alt+Maj+-</kbd>|<kbd>Alt+0150</kbd>|
+
+_* Attention, dans VSCode sur OSX, <kbd>Alt+Maj+F</kbd> dans l’éditeur est associé, par défaut, au reformatage du document. 
+ Pour éviter cela (et récupérer la gestion OSX de base de ce raccourci), ajoutez le réglage suivant à votre `keybindings.json` pour neutraliser le raccourci :_
+
+```json
+{
+  "key": "shift+alt+f",
+  "command": "-editor.action.formatDocument",
+  "when": "editorTextFocus && !editorReadonly"
+}
+```
