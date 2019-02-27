@@ -15,6 +15,8 @@
 |Context|Contexte (au sens React : avec une majuscule)|
 |Debug|Déboguer|
 |Error Boundaries|Périmètre d’erreur (NdT initiale, VO à favoriser)|
+|Event|Événement (on conserve les deux accents aigus malgré l'autorisation d'un accent grave de la dernière réforme)|
+|Event handler|Gestionnaire d’événement (au pluriel, les deux mots prennent un « s »)|
 |Feature|Fonctionnalité / Aspect (suivant le contexte)|
 |Function component(s)|Fonction(s) composant(s)|
 |Higher-Order Components / Functions|Composant / Fonction d’Ordre Supérieur (pour l’abréviation, favoriser le “HOC” de la VO)|
@@ -22,7 +24,7 @@
 |Immutability, Immutable, Mutable, Mutation|Immutabilité, Immuable, Modifiable, Mutation|
 |Lifecycle|Cycle de vie|
 |Linter|Linter (pas de VF)|
-|Listener, Event Listener, Event Handler|Écouteur, Écouteur d’événement, Gestionnaire d’événement|
+|Listener, Event Listener, Event Handler|Écouteur, Écouteur d’événement, Gestionnaire d’événement (au pluriel, les deux mots prennent un « s »)|
 |“looks like this”|« ressemble à ceci »|
 |Markup|Balisage|
 |Note|Remarque (blocs jaunes des docs)|
