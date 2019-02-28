@@ -23,6 +23,7 @@
 |Higher-Order Components / Functions|Composant / Fonction d’Ordre Supérieur (pour l’abréviation, favoriser le “HOC” de la VO)|
 |Hook|Hook (pas de VF)|
 |Immutability, Immutable, Mutable, Mutation|Immutabilité, Immuable, Modifiable, Mutation|
+|In the future|À l’avenir (surtout pas « dans le futur »)|
 |Lifecycle|Cycle de vie|
 |Linter|Linter (pas de VF)|
 |Listener, Event Listener, Event Handler|Écouteur, Écouteur d’événement, Gestionnaire d’événement (au pluriel, les deux mots prennent un « s »)|
@@ -32,6 +33,7 @@
 |Parameter|Le plus souvent employé pour désigner la valeur réellement passée, donc « argument ». Si on parle formellement du paramètre de la signature, dans l'abstrait, on gardera « paramètre »|
 |Placeholder|Valeur suggérée|
 |Predictible|Prévisible|
+|Prevent|Éviter (« prévenir » est plus juste mais d'un registre de langage trop recherché / soutenu, et peut être ambigu vis-à-vis du sens « avertir », ce qui est déroutant)|
 |Portals|Portails|
 |Prop(s)|Prop(s) (féminin)|
 |Reconcilation / Reconciler|Réconciliation / Réconcilieur|
@@ -134,7 +136,7 @@ Une expression comme *“it should give you some insights about state management
 
 ### Instead
 
-La doc abonde de phrases suggérant une approche alternative en disant “do \[this and that and this\] instead.”  Il ne faut pas laisser ça en fin de phrase, et éviter la traduction « à la place », aussi.  On préfèrera de loin utiliser « plutôt » et le repositionner comme l’adverbe qu’il est.
+La doc abonde de phrases suggérant une approche alternative en disant “do \[this and that and this\] instead.”  Il ne faut pas laisser ça en fin de phrase, et éviter la traduction « à la place », aussi.  On préfèrera de loin utiliser « plutôt » et le repositionner comme l’adverbe qu’il est.  En début de phrase, on peut utiliser « Au lieu de ça ».
 
 > perform your work in componentDidMount() or the other lifecycle methods instead
 
