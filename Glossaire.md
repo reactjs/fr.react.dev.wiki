@@ -30,6 +30,7 @@
 |“looks like this”|« ressemble à ceci »|
 |Markup|Balisage|
 |Note|Remarque (blocs jaunes des docs)|
+|Online playground|Terrain de jeu en ligne|
 |Parameter|Le plus souvent employé pour désigner la valeur réellement passée, donc « argument ». Si on parle formellement du paramètre de la signature, dans l'abstrait, on gardera « paramètre »|
 |Placeholder|Valeur suggérée|
 |Predictible|Prévisible|
@@ -49,6 +50,7 @@
 |Typechecking|Validation de types|
 |UI|Interface utilisateur|
 |Web Components|Web Components (VF inutilisée, favoriser la VO)|
+|Widget|Chaque fois que possible, « élément d’interface ». Si c'est ampoulé dans le contexte, on garde mais en italiques : _widget_|
 
 ## Ce qui a besoin d’explications
 
