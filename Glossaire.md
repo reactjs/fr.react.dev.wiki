@@ -46,6 +46,7 @@
 |Subscription, Subscribe, Unsubscribe|Abonnement, S’abonner, Se désabonner|
 |Support(ed)|Prise en charge / pris(e) en charge (en aucun cas « Support(er) » / « Supporté(e) »)|
 |Tag|Balise|
+|Throw (an error/exception)|Lever (une erreur/exception). En particulier, pas « lancer » ni « générer »|
 |Tutorial|Tutoriel (éviter Didacticiel)|
 |Typechecking|Validation de types|
 |UI|Interface utilisateur|
