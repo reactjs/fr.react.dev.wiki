@@ -264,8 +264,20 @@ Contrairement à la plupart des verbes avec « que », « après que » n’
 > 🔴️ Après que vous ayez sauvé le fichier, Gastby met la page à jour
 
 > ✅ React refera le rendu après qu’il *aura* appliqué les lots de mise à jour d’état
-> 
+
 > ✅ Après que vous *avez* sauvé le fichier, Gastby met la page à jour
+
+### « La plupart » / « La majorité » / « L’essentiel »
+
+On accorde le verbe en genre et en nombre avec **le complément** :
+
+> 🔴️ La plupart des gens pense que Facebook est utile
+
+> 🔴️ La majorité du séjour sera passée à visiter les temples
+
+> ✅ La plupart des personnes interrogées ne savaient pas
+
+> ✅ L'essentiel de la journée était consacrée aux échanges
 
 ### L’épineux verbe (R)appeler
 
