@@ -11,6 +11,7 @@
 |Bug|Bug (en aucun cas le moche et inutilisé *bogue*, **mais** on dira *déboguer*)
 |Callback|Fonction de rappel|
 |Class component(s)|Composant(s) à base de classe|
+|Click me|Cliquez ici (un élément d'interface n'est pas une entité animée, sujet, capable d'exprimer une telle demande)|
 |Closure|Fermeture lexicale (NdT initiale, VF à favoriser)|
 |Confusing|Déroutant, déconcertant. Voir aussi *Confusion* dans la liste qui suit.|
 |Context|Contexte (au sens React : avec une majuscule)|
