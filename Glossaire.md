@@ -15,7 +15,7 @@
 |Closure|Fermeture lexicale (NdT initiale, VF à favoriser)|
 |Confusing|Déroutant, déconcertant. Voir aussi *Confusion* dans la liste qui suit.|
 |Context|Contexte (au sens React : avec une majuscule)|
-|Debug|Déboguer|
+|Debug, Debugging|Déboguer, Débogage|
 |Error Boundaries|Périmètre d’erreur (NdT initiale, VO à favoriser)|
 |Event|Événement (on conserve les deux accents aigus malgré l'autorisation d'un accent grave de la dernière réforme)|
 |Event handler|Gestionnaire d’événement (au pluriel, les deux mots prennent un « s »)|
