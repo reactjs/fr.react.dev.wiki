@@ -255,9 +255,11 @@ Ou encore :
 
 > Quand vous aurez fini, vous voudrez peut-être vider le cache.
 
-### « Après que »
+### « Après que » et les autres « que » suivis de l'indicatif
 
-Contrairement à la plupart des verbes avec « que », « après que » n’est pas suivi du subjectif mais de l’indicatif (ou du futur antérieur, selon le temps en vigueur), l’action de référence *étant déjà passée*, et ne relevant donc plus de la supposition.
+Contrairement à la plupart des usages avec « que », « après que » n’est pas suivi du subjectif mais de l’indicatif (ou du futur antérieur, selon le temps en vigueur), l’action de référence *étant déjà passée*, et ne relevant donc plus de la supposition.
+
+Dans le même esprit, les verbes représentant une assurance, une garantie, une certitude, sont suivis s'ils utilisent « que » de l'indicatif.  Ça concerne notamment : garantir, attester, assurer, certifier, vérifier…
 
 > 🔴️ React refera le rendu après qu’il ait appliqué les lots de mise à jour d’état
 
