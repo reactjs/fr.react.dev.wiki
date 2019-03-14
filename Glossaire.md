@@ -10,6 +10,7 @@
 |Boilerplate (code)|Code générique|
 |Bug|Bug (en aucun cas le moche et inutilisé *bogue*, **mais** on dira *déboguer*)
 |Callback|Fonction de rappel|
+|Caveats|Limitations|
 |Class component(s)|Composant(s) à base de classe|
 |Click me|Cliquez ici (un élément d'interface n'est pas une entité animée, sujet, capable d'exprimer une telle demande)|
 |Closure|Fermeture lexicale (NdT initiale, VF à favoriser)|
