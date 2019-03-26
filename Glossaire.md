@@ -18,6 +18,7 @@
 |Context|Contexte (au sens React : avec une majuscule)|
 |Debug, Debugging|Déboguer, Débogage|
 |Error Boundaries|Périmètre d’erreur (NdT initiale, VO à favoriser)|
+|Escape hatch|Échappatoire|
 |Event|Événement (on conserve les deux accents aigus malgré l'autorisation d'un accent grave de la dernière réforme)|
 |Event handler|Gestionnaire d’événement (au pluriel, les deux mots prennent un « s »)|
 |Feature|Fonctionnalité / Aspect (suivant le contexte)|
@@ -39,7 +40,7 @@
 |Prevent|Éviter (« prévenir » est plus juste mais d'un registre de langage trop recherché / soutenu, et peut être ambigu vis-à-vis du sens « avertir », ce qui est déroutant)|
 |Portals|Portails|
 |Prop(s)|Prop(s) (féminin)|
-|Reconcilation / Reconciler|Réconciliation / Réconcilieur|
+|Reconcilation / Reconciler|Réconciliation / Réconciliateur|
 |Reducer|Réducteur|
 |Ref|Ref (pas de VF)|
 |Render Props|Props de rendu|
