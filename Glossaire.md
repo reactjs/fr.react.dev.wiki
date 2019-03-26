@@ -41,8 +41,9 @@
 |Prop(s)|Prop(s) (féminin)|
 |Reconcilation / Reconciler|Réconciliation / Réconcilieur|
 |Reducer|Réducteur|
-|Render Props|Props de rendu|
 |Ref|Ref (pas de VF)|
+|Render Props|Props de rendu|
+|Repository|Dépôt|
 |Return|Renvoyer (« retourner » est une notion spatiale de rotation)|
 |Side effect(s)|Effet(s) de bord (on n'accorde pas « bord »)|
 |Subscription, Subscribe, Unsubscribe|Abonnement, S’abonner, Se désabonner|
