@@ -491,6 +491,7 @@ Besoin d’un caractère vite fait ?  Gardez-moi cette section au chaud !
 
 |Nom|Caractère|Entité HTML|Clavier Mac FR|Clavier Win FR|
 |-|-|-|-|-|
+|Digramme soudé oe|œ|`&oelig;`|<kbd>Alt+o</kbd>|<kbd>Alt+0156</kbd>|
 |É majuscule|É|`&Eacute;`|<kbd>⇪</kbd> puis <kbd>é</kbd>|<kbd>Alt+0201</kbd>|
 |È majuscule|È|`&Egrave;`|<kbd>⇪</kbd> puis <kbd>è</kbd>|<kbd>Alt+0200</kbd>|
 |À majuscule|À|`&Agrave;`|<kbd>⇪</kbd> puis <kbd>à</kbd>|<kbd>Alt+0192</kbd>|
