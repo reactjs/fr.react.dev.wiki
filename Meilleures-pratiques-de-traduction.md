@@ -15,7 +15,7 @@
 - [Faux amis](#faux-amis)
 - [Au sujet de l’écriture inclusive](#au-sujet-de-lécriture-inclusive)
 - [Typographie](#typographie)
-
+- [Respecter l’algo de diff](#respecter-lalgo-de-diff)
 
 Ce document tente de centraliser l’ensemble des éléments importants du savoir-faire de traduction technique des membres de l’équipe, notamment les traducteurs chevronnés, afin d’aider les plus novices à monter en gamme rapidement, et de réduire la charge lors des revues de code internes sur les PR de traduction.
 
@@ -516,3 +516,13 @@ _* Attention, dans VSCode sur OSX, <kbd>Alt+Maj+F</kbd> dans l’éditeur est as
   "when": "editorTextFocus && !editorReadonly"
 }
 ```
+
+## Respecter l’algo de diff
+
+Git, et donc GitHub, essaie de faire des diffs malins pour bien regrouper les portions VO juste au-dessus de leur changement VF, et faciliter ainsi considérablement la revue de _Pull Request_. Mais **pour que ça marche, il est impératif de ne pas flinguer la mise en forme principale du texte !**
+
+En particulier, faites bien attention à :
+
+- Ne pas modifier le nombre de sauts de ligne entre deux blocs
+- Ne pas introduire ou retirer un saut de ligne au sein d'un bloc
+- Ne pas introduire ou retirer des délimiteurs visuels tels que les barres de séparation (ex. `-------` ou `******`, à partir de 3 caractères successifs).
