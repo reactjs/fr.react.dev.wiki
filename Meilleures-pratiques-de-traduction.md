@@ -72,7 +72,7 @@ Un cas particulier de cette notion d'intention, ce sont les titres et sous-titre
 Nombre de titres sont en “Title Case”, avec la plupart des initiales en majuscules.  En français, ça n'a pas lieu d'être, et l'équipe React est pour suivre les normes localisées.  On utilisera donc une capitalisation classique, avec seule la première initiale en majuscules
 
 ```md
-## Convertir une fonction en classe {#converting-a-function-to-a-class}
+## Convertir une fonction en classe {/* converting-a-function-to-a-class */}
 ```
 
 Vous remarquerez par ailleurs, comme ci-dessus, que chaque titre de pages utilise un ID explicite.
