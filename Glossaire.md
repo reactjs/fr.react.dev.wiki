@@ -32,7 +32,9 @@
 |Listener, Event Listener, Event Handler|Écouteur, Écouteur d’événement, Gestionnaire d’événement (au pluriel, les deux mots prennent un « s »)|
 |“looks like this”|« ressemble à ceci »|
 |Markup|Balisage|
+|Next steps|Et maintenant ? (en fin de page, pour lier vers la suite des docs)|
 |Note|Remarque (blocs jaunes des docs)|
+|Notice|Remarquez / Voyez comme (début de phrase, suite à un extrait de code ou une sandbox)|
 |Online playground|Terrain de jeu en ligne|
 |Parameter|Le plus souvent employé pour désigner la valeur réellement passée, donc « argument ». Si on parle formellement du paramètre de la signature, dans l'abstrait, on gardera « paramètre »|
 |Placeholder|Valeur suggérée|
@@ -43,6 +45,7 @@
 |Reconcilation / Reconciler|Réconciliation / Réconciliateur|
 |Reducer|Réducteur|
 |Ref|Ref (pas de VF)|
+|Render(ing)|Affichage / Afficher (cas général) -- Renderer / Rendering (mécanisme technique du moteur React, décrit spécifiquement)|
 |Render Props|Props de rendu|
 |Repository|Dépôt|
 |Return|Renvoyer (« retourner » est une notion spatiale de rotation)|
