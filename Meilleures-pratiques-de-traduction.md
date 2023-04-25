@@ -435,7 +435,7 @@ Les guillemets français sont les « chevrons » (`«` et `»`) et sont sépar
 
 ### Apostrophe
 
-L’apostrophe n’est pas juste le `'` du clavier, mais bien le `’`.  Christophe a tendance à le taper directement propre dans le source, mais pour la partie prose en tout cas, le traitement Markdown appliqué par le système du site transformera automatiquement `'` et apostrophe propre, donc ne soyez pas trop à fond là-dessus.
+L’apostrophe n’est pas juste le `'` du clavier, mais bien le `’`.  Christophe a tendance à le taper directement propre dans le source, et malheureusement, sur les nouvelles docs, le traitement Markdown appliqué par le système du site **ne transformera pas automatiquement** `'` en apostrophe propre, donc pensez juste à faire un rechercher-remplacer pertinent avant d'envoyer votre PR.
 
 Pour les littéraux chaîne de caractère dans le code en revanche, s’il doit y en avoir, essayez de mettre le bon glyphe, ne serait-ce que pour ne pas avoir à jouer sur les délimiteurs ou l’échappement du littéral.
 
