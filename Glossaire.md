@@ -42,6 +42,7 @@
 |Prevent|Éviter (« prévenir » est plus juste mais d'un registre de langage trop recherché / soutenu, et peut être ambigu vis-à-vis du sens « avertir », ce qui est déroutant)|
 |Portals|Portails|
 |Prop(s)|Prop(s) (féminin)|
+|Race condition|Race condition, en italiques (aucune VF bien établie ; l'éventuel lien Wikipedia pointera toutefois sur la page FR)|
 |Reconcilation / Reconciler|Réconciliation / Réconciliateur|
 |Reducer|Réducteur|
 |Ref|Ref (pas de VF)|
