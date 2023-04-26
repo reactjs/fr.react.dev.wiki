@@ -5,7 +5,7 @@
 - [Intention](#intention)
 - [Titres, IDs de titres et ancres des liens](#titres-ids-de-titres-et-ancres-des-liens)
 - [Exemples et codes sources](#exemples-et-codes-sources)
-- [Liens CodePen](#liens-codepen)
+- [Défis et exemples](#defis-et-exemples)
 - [Liens vers des docs externes](#liens-vers-des-docs-externes)
 - [Adverbes, locutions adverbiales et compléments circonstanciels](#adverbes-locutions-adverbiales-et-compléments-circonstanciels)
 - [Mots français à n’importe quel coût](#mots-français-à-nimporte-quel-coût)
@@ -79,6 +79,8 @@ Vous remarquerez par ailleurs, comme ci-dessus, que chaque titre de pages utilis
 
 **Ne traduisez jamais l'ID**. Il est utilisé par des liens entrants partout dans le reste du site, et doit être préservé. Par ailleurs, un avantage de cette approche est qu'elle permet de conserver la même URL ciblée (avec une ancre) d'une langue à l'autre : il suffit de changer le sous-domaine de langue.
 
+On ne traduit pas toute l'UI de navigation tout de suite, mais pensez tout de même, si le titre de la page que vous traduisez figure dans une *sidebar*, à synchroniser le titre de l'entrée de navigation dans le fichier `src/sidebar*.json` correspondant, par cohérence.
+
 ## Exemples et codes sources
 
 Règles d’or :
@@ -145,20 +147,15 @@ La doc React emploie le *style par défaut* de Prettier ; si vous avez des régl
 
 Faites aussi attention au retour forcé à la ligne automatique (possible avec des extensions type Rewrap), qui pourrit bien les diffs ensuite…
 
-## Liens CodePen
+## Défis et exemples
 
-Les docs contiennent deux types de liens vers CodePen :
+Nombre de pages comportent des blocs d'exemples avec onglets et éditeurs interactifs.  De même, beaucoup de pages ont le même type de blocs pour les "défis" (_challenges_) en fin de contenu.
 
-- Les liens classiques, utilisant une cible `https://codepen.io/…`.  Il n'y a alors rien de particulier à faire, à part traduire le cœur de libellé en « Essayer sur CodePen ».
-- Les liens « REPL » de protocole `codepen://`.  Ces liens ont généralement un bloc de label vide, le texte par défaut étant un “Try it on CodePen” en grasses.  Mais ce bloc de label n'accepte pas de mise en forme (en tout cas pas de grasses).  Il faudra donc fournir le texte (toujours « Essayer sur CodePen » *et enrober l'ensemble du lien par des grasses* :
+Les onglets sont au sein d'une zone de défilement horizontale conditionnelle.  Lorsque celle-ci en vient à proposer un défilement, c'est assez disgracieux.
 
-```md
-[](codepen://components-and-props/extracting-components-continued)
-```
-⬇️
-```md
-**[Essayer sur CodePen](codepen://components-and-props/extracting-components-continued)**
-```
+Dans la mesure du possible, essayez de traduire les titres originaux de façon assez concise pour éviter le défilement, surtout s'il n'était pas présent à l'origine. Parfois, les titres originaux sont inutilement qualifiés (par exemple "Focus a field on mount" qui pourrait tout aussi bien être "Focus on mount") et la VF peut simplifier la qualification pour rester concise ("Focus au montage") et éviter le défilement.
+
+En revanche, si le défilement est incontournable (trop d'onglets, etc.) ne raccourcissez pas inutilement les traductions.
 
 ## Liens vers des docs externes
 
