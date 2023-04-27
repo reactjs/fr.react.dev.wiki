@@ -28,6 +28,7 @@
 |Immutability, Immutable, Mutable, Mutation|Immutabilité, Immuable, Modifiable, Mutation|
 |In the future|À l’avenir (surtout pas « dans le futur »)|
 |Lifecycle|Cycle de vie|
+|Lift(ing) state up|Faire remonter l’état|
 |Linter|Linter (pas de VF)|
 |Listener, Event Listener, Event Handler|Écouteur, Écouteur d’événement, Gestionnaire d’événement (au pluriel, les deux mots prennent un « s »)|
 |“looks like this”|« ressemble à ceci »|
