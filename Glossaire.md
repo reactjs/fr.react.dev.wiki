@@ -202,6 +202,8 @@ Ou encore :
 
 Ce sont des termes-clés dans le monde React.  Mais leur usage anglais a besoin de pas mal d’adaptations pour la VF.
 
+**⚠️⚠️⚠️ Dès qu'on ne parle pas spécifiquement du mécanisme technique React (la phase de rendu, donc le calcul de DOM virtuel sur base du JSX), on préfèrera autant que possible un synonyme d'approximation suffisante : principalement afficher/affichage, ou lorsqu'on parle d'écrire du code de rendu, "écrire".  On réserve les formes ci-dessous à la notion technique de rendu dans React, qui est peu courante dans la partie Learn des docs.**
+
 - *“The component renders / produces its rendering”* ➡️ « le composant fait son rendu »
 - *“The parent renders its children ”* ➡️ « le parent fait le rendu de ses enfants »
 
