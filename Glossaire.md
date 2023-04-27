@@ -61,6 +61,8 @@
 |UI|Interface utilisateur|
 |Web Components|Web Components (VF inutilisée, favoriser la VO)|
 |Widget|Chaque fois que possible, « élément d’interface ». Si c'est ampoulé dans le contexte, on garde mais en italiques : _widget_|
+|Wrapper|… d'enrobage / enrobant (ex. "wrapper node" → "nœud enrobant", "wrapper element / tag" → "élément enrobant")|
+|Wrapping|Enrobage (pas englobage)|
 
 ## Ce qui a besoin d’explications
 
