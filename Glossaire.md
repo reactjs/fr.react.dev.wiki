@@ -64,6 +64,7 @@
 |Typechecking|Validation de types|
 |UI|Interface utilisateur|
 |Web Components|Web Components (VF inutilisée, favoriser la VO)|
+|What's next?|Et maintenant ? (notamment en bas des pages d'intro de chapitre / section)|
 |Widget|Chaque fois que possible, « élément d’interface ». Si c'est ampoulé dans le contexte, on garde mais en italiques : _widget_|
 |Wrapper|… d'enrobage / enrobant (ex. "wrapper node" → "nœud enrobant", "wrapper element / tag" → "élément enrobant")|
 |Wrapping|Enrobage (pas englobage)|
