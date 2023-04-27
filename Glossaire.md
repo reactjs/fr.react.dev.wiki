@@ -39,8 +39,10 @@
 |Online playground|Terrain de jeu en ligne|
 |Parameter|Le plus souvent employé pour désigner la valeur réellement passée, donc « argument ». Si on parle formellement du paramètre de la signature, dans l'abstrait, on gardera « paramètre »|
 |Placeholder|Valeur suggérée|
+|Playground|Bac à sable|
 |Predictible|Prévisible|
 |Prevent|Éviter (« prévenir » est plus juste mais d'un registre de langage trop recherché / soutenu, et peut être ambigu vis-à-vis du sens « avertir », ce qui est déroutant)|
+|Prop drilling|Faire percoler les props|
 |Portals|Portails|
 |Prop(s)|Prop(s) (féminin)|
 |Race condition|Race condition, en italiques (aucune VF bien établie ; l'éventuel lien Wikipedia pointera toutefois sur la page FR)|
@@ -51,6 +53,7 @@
 |Render Props|Props de rendu|
 |Repository|Dépôt|
 |Return|Renvoyer (« retourner » est une notion spatiale de rotation)|
+|Sandbox|Bac à sable|
 |Side effect(s)|Effet(s) de bord (on n'accorde pas « bord »)|
 |Subscription, Subscribe, Unsubscribe|Abonnement, S’abonner, Se désabonner|
 |Support(ed)|Prise en charge / pris(e) en charge (en aucun cas « Support(er) » / « Supporté(e) »)|
