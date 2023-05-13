@@ -53,6 +53,7 @@
 |Render(ing)|Affichage / Afficher (cas général) -- Renderer / Rendering (mécanisme technique du moteur React, décrit spécifiquement)|
 |Render Props|Props de rendu|
 |Repository|Dépôt|
+|Réspond|Réagir (plutôt que "répondre"), la plupart du temps ("réagir aux événements")|
 |Return|Renvoyer (« retourner » est une notion spatiale de rotation)|
 |Sandbox|Bac à sable|
 |Side effect(s)|Effet(s) de bord (on n'accorde pas « bord »)|
