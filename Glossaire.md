@@ -26,7 +26,7 @@
 |Higher-Order Components / Functions|Composant / Fonction d’Ordre Supérieur (pour l’abréviation, favoriser le “HOC” de la VO)|
 |Hook|Hook (pas de VF)|
 |Immutability, Immutable, Mutable, Mutation|Immutabilité, Immuable, Modifiable, Mutation|
-|Input|Champ de saisie (lorsqu'on parle de ça, ce qui est le cas le plus courant). Si on parle vraiment d'une donnée abstraite, en entrée d'un algorithme par exemple, on dira « entrée »|
+|Input|Si on parle d'un champ, on dira "champ" ou "champ de saisie" ou "champ textuel". Si on parle d'une action de l'utilisateur qui sert d'entrée aux rendus etc., on dira "action" (si ça peut inclure des entrées souris) ou "saisie" (si c'est juste dans des champs). Si on parle vraiment d'une donnée abstraite (notion d'E/S), en entrée d'un algorithme par exemple, on dira « entrée »|
 |In the future|À l’avenir (surtout pas « dans le futur »)|
 |Lifecycle|Cycle de vie|
 |Lift(ing) state up|Faire remonter l’état|
