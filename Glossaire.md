@@ -39,6 +39,7 @@
 |Notice|Remarquez / Voyez comme (début de phrase, suite à un extrait de code ou une sandbox)|
 |Online playground|Terrain de jeu en ligne|
 |Parameter|Le plus souvent employé pour désigner la valeur réellement passée, donc « argument ». Si on parle formellement du paramètre de la signature, dans l'abstrait, on gardera « paramètre »|
+|Piece (of code/logic/JSX)|Bout (de code / logique / JSX) plutôt que "morceau", trop "physique"|
 |Placeholder|Valeur suggérée|
 |Playground|Bac à sable|
 |Predictible|Prévisible|
