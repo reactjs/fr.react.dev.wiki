@@ -22,6 +22,7 @@
 |Event|Événement (on conserve les deux accents aigus malgré l'autorisation d'un accent grave de la dernière réforme)|
 |Event handler|Gestionnaire d’événement (au pluriel, les deux mots prennent un « s »)|
 |Feature|Fonctionnalité / Aspect (suivant le contexte)|
+|Format / Formatter / Formatting |Formater (verbe) / Formateur / Formatage (**un seul T**)|
 |Function component(s)|Fonction(s) composant(s)|
 |Higher-Order Components / Functions|Composant / Fonction d’Ordre Supérieur (pour l’abréviation, favoriser le “HOC” de la VO)|
 |Hook|Hook (pas de VF)|
