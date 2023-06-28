@@ -234,6 +234,21 @@ En français, on prendra soin de respecter la concordance des temps et donc d’
 
 > Une fois que vous aurez fini, lancez le script
 
+### Futur simple vs. auxiliaire
+
+Ce n'est pas une erreur, mais une question de fluidité, de concision, d'élégance.
+
+On évitera systématiquement le recours à l'auxiliaire aller au futur suivi d'un infinitif, pour lui préférer un futur simple du verbe :
+
+> 🔴️ Quand l'utilisateur va cliquer sur le bouton
+
+> 🔴️ React va refaire le rendu
+
+> ✅ Quand l'utilisateur cliquera sur le bouton
+
+> ✅ React refera le rendu
+
+
 ### “Might”
 
 Les articles et docs techniques respectueux de leur lectorat emploient volontiers l’auxiliaire *might*, qui indique une possibilité incertaine (*may* étant déjà plus probable).  La traduction française évitera généralement le conditionnel pour utiliser, suivant le cas, un présent ou un futur, couplé à « peut-être » :
