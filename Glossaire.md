@@ -26,7 +26,7 @@
 |Function component(s)|Fonction(s) composant(s)|
 |Higher-Order Components / Functions|Composant / Fonction d’Ordre Supérieur (pour l’abréviation, favoriser le “HOC” de la VO)|
 |Hook|Hook (pas de VF)|
-|Immutability, Immutable, Mutable, Mutation|Immutabilité, Immuable, Modifiable, Mutation|
+|Immutability, Immutable|Immutabilité, Immuable (ou non modifiable). Voir aussi *Mutate / Mutable / Mutative*.|
 |Input|Si on parle d'un champ, on dira "champ" ou "champ de saisie" ou "champ textuel". Si on parle d'une action de l'utilisateur qui sert d'entrée aux rendus etc., on dira "action" (si ça peut inclure des entrées souris) ou "saisie" (si c'est juste dans des champs). Si on parle vraiment d'une donnée abstraite (notion d'E/S), en entrée d'un algorithme par exemple, on dira « entrée »|
 |In the future|À l’avenir (surtout pas « dans le futur »)|
 |Lifecycle|Cycle de vie|
@@ -35,6 +35,7 @@
 |Listener, Event Listener, Event Handler|Écouteur, Écouteur d’événement, Gestionnaire d’événement (au pluriel, les deux mots prennent un « s »)|
 |“looks like this”|« ressemble à ceci »|
 |Markup|Balisage|
+|Mutate / Mutable / Mutative|Modifier / Modifier / Modifiant(e). Voir aussi *Immutability, Immutable*.|
 |Next steps|Et maintenant ? (en fin de page, pour lier vers la suite des docs)|
 |Note|Remarque (blocs jaunes des docs)|
 |Notice|Remarquez / Voyez comme (début de phrase, suite à un extrait de code ou une sandbox)|
