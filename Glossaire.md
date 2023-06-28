@@ -35,7 +35,7 @@
 |Listener, Event Listener, Event Handler|Écouteur, Écouteur d’événement, Gestionnaire d’événement (au pluriel, les deux mots prennent un « s »)|
 |“looks like this”|« ressemble à ceci »|
 |Markup|Balisage|
-|Mutate / Mutable / Mutative|Modifier / Modifier / Modifiant(e). Voir aussi *Immutability, Immutable*.|
+|Mutate / Mutable / Mutative|Modifier / Modifiable / Modifiant(e). Voir aussi *Immutability, Immutable*.|
 |Next steps|Et maintenant ? (en fin de page, pour lier vers la suite des docs)|
 |Note|Remarque (blocs jaunes des docs)|
 |Notice|Remarquez / Voyez comme (début de phrase, suite à un extrait de code ou une sandbox)|
