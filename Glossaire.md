@@ -2,6 +2,7 @@
 
 |anglais|français|
 |-|-|
+|Add / Edit / Remove|Ajouter / Modifier (**pas** Éditer) / Supprimer **ou** Retirer, suivant ce qui est le plus approprié|
 |App|Appli (plus court et « réel » que « application »)|
 |Arbitrary|Quelconque (« arbitraire » sous-entend généralement une décision humaine)|
 |Arrow function|Fonction fléchée|
