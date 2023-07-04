@@ -18,6 +18,7 @@
 |Confusing|Déroutant, déconcertant. Voir aussi *Confusion* dans la liste qui suit.|
 |Context|Contexte (au sens React : avec une majuscule)|
 |Debug, Debugging|Déboguer, Débogage|
+|Destructuring|Déstructurer / déstructuration. On évite la trad très discutable par "décomposition" du MDN FR. Voir aussi *Rest / Spread*.|
 |Error Boundaries|Périmètre d’erreur (NdT initiale, VO à favoriser)|
 |Escape hatch|Échappatoire|
 |Event|Événement (on conserve les deux accents aigus malgré l'autorisation d'un accent grave de la dernière réforme)|
@@ -58,7 +59,8 @@
 |Render(ing)|Affichage / Afficher (cas général) -- Renderer / Rendering (mécanisme technique du moteur React, décrit spécifiquement)|
 |Render Props|Props de rendu|
 |Repository|Dépôt|
-|Réspond|Réagir (plutôt que "répondre"), la plupart du temps ("réagir aux événements")|
+|Respond|Réagir (plutôt que "répondre"), la plupart du temps ("réagir aux événements")|
+|Rest / Spread|*Rest* / *Spread*, tels quels. On évite la trad très discutable par "décomposition" du MDN FR. Voir aussi *Destructuring*.|
 |Return|Renvoyer (« retourner » est une notion spatiale de rotation)|
 |Sandbox|Bac à sable|
 |Side effect(s)|Effet(s) de bord (on n'accorde pas « bord »)|
