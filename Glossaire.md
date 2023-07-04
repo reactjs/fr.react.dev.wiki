@@ -239,7 +239,9 @@ On traduira *“stateful”* par « à état » (et non « avec état »), e
 
 |anglais|français|
 |-|-|
-|||
-|||
-|||
-|||
+|Reference|Référence|
+|Parameters|Paramètres|
+|Returns|Valeur renvoyée|
+|Caveats|Limitations|
+|Usage|Utilisation|
+|Troubleshooting|Dépannage|
