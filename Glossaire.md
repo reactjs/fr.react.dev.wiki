@@ -240,6 +240,7 @@ On traduira *“stateful”* par « à état » (et non « avec état »), e
 |anglais|français|
 |-|-|
 |Reference|Référence|
+|"See more examples below"|Voir d'autres exemples ci-dessous|
 |Parameters|Paramètres|
 |Returns|Valeur renvoyée|
 |Caveats|Limitations|
