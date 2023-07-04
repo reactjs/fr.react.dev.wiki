@@ -234,3 +234,12 @@ Là aussi, on touche à quelque chose de très commun avec React.  L’état en 
 - **état (global) applicatif**, par ex. celui qu’on trouverait dans un *store* Redux.  Dans un tel cas, on parlera d’« état applicatif » ou d’« état global ».
 
 On traduira *“stateful”* par « à état » (et non « avec état »), et *“state logic”* par « logique à état » plutôt que « logique d’état » (qui fait un peu trop « raison d’État »).
+
+## Sections des pages de référence
+
+|anglais|français|
+|-|-|
+|||
+|||
+|||
+|||
