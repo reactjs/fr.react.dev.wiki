@@ -54,6 +54,7 @@
 |Portals|Portails|
 |Prop(s)|Prop(s) (féminin)|
 |Race condition|Race condition, en italiques (aucune VF bien établie ; l'éventuel lien Wikipedia pointera toutefois sur la page FR)|
+|React Dev Tools|outils de développement React|
 |Reconcilation / Reconciler|Réconciliation / Réconciliateur|
 |Reducer|Réducteur|
 |Ref|Ref (pas de VF)|
