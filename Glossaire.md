@@ -26,6 +26,7 @@
 |Event handler|Gestionnaire d’événement (au pluriel, les deux mots prennent un « s »)|
 |Feature|Fonctionnalité / Aspect (suivant le contexte)|
 |Fix|Corriger (verbe), correctif (nom). Pas "résoudre" : on résout un casse-tête / une équation / une énigme, on corrige un défaut / bug.|
+|Flicker|Vaciller (affichage)|
 |Format / Formatter / Formatting |Formater (verbe) / Formateur / Formatage (**un seul T**)|
 |Function component(s)|Fonction(s) composant(s)|
 |Higher-Order Components / Functions|Composant / Fonction d’Ordre Supérieur (pour l’abréviation, favoriser le “HOC” de la VO)|
