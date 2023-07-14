@@ -19,6 +19,7 @@
 |Context|Contexte (au sens React : avec une majuscule)|
 |Debug, Debugging|Déboguer, Débogage|
 |Destructuring|Déstructurer / déstructuration. On évite la trad très discutable par "décomposition" du MDN FR. Voir aussi *Rest / Spread*.|
+|Edit|Modifier / modifiez (en français, "éditer" est vraiment une opération d'impression, comme éditer un bulletin, une facture, un document|
 |Email|"E-mail" la plupart du temps (noms de champs, etc.), en tant que donnée lors d'une phrase vous pouvez dire "courriel" si vous le souhaitez.|
 |Error Boundaries|Périmètre d’erreur (NdT initiale, VO à favoriser)|
 |Escape hatch|Échappatoire|
